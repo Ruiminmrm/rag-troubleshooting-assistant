@@ -1,0 +1,20 @@
+{"question": "What does 'Got exception while serving blk to' mean on a DataNode and what should I check?", "expected_source": "hdfs_datanode_troubleshooting.md"}
+{"question": "Is 'PacketResponder terminating' an error?", "expected_source": "hdfs_datanode_troubleshooting.md"}
+{"question": "Why are blocks under-replicated in HDFS?", "expected_source": "hdfs_datanode_troubleshooting.md"}
+{"question": "What does blockMap updated addStoredBlock mean?", "expected_source": "hdfs_datanode_troubleshooting.md"}
+{"question": "How do I stop brute-force root password attempts over SSH?", "expected_source": "ssh_authentication_troubleshooting.md"}
+{"question": "What does POSSIBLE BREAK-IN ATTEMPT reverse mapping mean?", "expected_source": "ssh_authentication_troubleshooting.md"}
+{"question": "An engineer gets 'No more user authentication methods' when logging in. What should they check?", "expected_source": "ssh_authentication_troubleshooting.md"}
+{"question": "What is 'Did not receive identification string'?", "expected_source": "ssh_authentication_troubleshooting.md"}
+{"question": "Many ftpd connections from unknown hosts appear in the log. Is that a problem?", "expected_source": "linux_syslog_guide.md"}
+{"question": "Why does su open sessions for the news and cyrus users?", "expected_source": "linux_syslog_guide.md"}
+{"question": "Which kernel messages indicate a failing disk or out of memory?", "expected_source": "linux_syslog_guide.md"}
+{"question": "How do I tell if a failed test is caused by the product or the test environment?", "expected_source": "test_environment_triage_runbook.md"}
+{"question": "Can overheating or cooling problems make tests flaky?", "expected_source": "test_environment_triage_runbook.md"}
+{"question": "What evidence should I save before re-running a failed test?", "expected_source": "test_environment_triage_runbook.md"}
+{"question": "Show DataXceiver warnings about serving blocks to other nodes", "expected_source": "HDFS_2k.log"}
+{"question": "Which DataNode received blocks from 10.251.73.220?", "expected_source": "HDFS_2k.log"}
+{"question": "Failed password for invalid user admin from which IPs?", "expected_source": "OpenSSH_2k.log"}
+{"question": "Find sshd disconnects with Bye Bye preauth", "expected_source": "OpenSSH_2k.log"}
+{"question": "Find ftpd connection lines in the system log", "expected_source": "Linux_2k.log"}
+{"question": "Show sshd pam_unix authentication failures with tty NODEVssh", "expected_source": "Linux_2k.log"}

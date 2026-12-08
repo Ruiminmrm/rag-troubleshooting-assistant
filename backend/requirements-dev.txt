@@ -1,0 +1,9 @@
+# Light set for tests and CI: no torch / sentence-transformers needed,
+# because the embedding model is only loaded when it is first used.
+psycopg[binary]>=3.1
+pgvector>=0.3
+fastapi>=0.110
+openai>=1.30
+python-dotenv>=1.0
+httpx>=0.27
+pytest>=8.0
